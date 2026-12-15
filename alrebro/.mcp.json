@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alrebro": {
+      "type": "http",
+      "url": "https://mcp.alrebro.com/mcp"
+    }
+  }
+}

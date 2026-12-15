@@ -1,0 +1,36 @@
+{
+  "name": "alrebro",
+  "owner": {
+    "name": "Alrebro",
+    "email": "contact@alrebro.com",
+    "url": "https://alrebro.com"
+  },
+  "metadata": {
+    "description": "Alrebro AI visibility plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "alrebro",
+      "source": "./alrebro",
+      "description": "Track whether ChatGPT, Perplexity and Gemini recommend your business, see competitors and citations, and get ranked fix tasks \u2014 from inside your AI assistant.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alrebro",
+        "email": "contact@alrebro.com"
+      },
+      "homepage": "https://alrebro.com",
+      "license": "MIT",
+      "keywords": [
+        "ai-visibility",
+        "seo",
+        "geo",
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "mcp"
+      ],
+      "category": "marketing"
+    }
+  ]
+}

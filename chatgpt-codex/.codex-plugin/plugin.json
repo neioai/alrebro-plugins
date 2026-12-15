@@ -1,0 +1,40 @@
+{
+  "name": "alrebro",
+  "version": "1.0.0",
+  "description": "Track whether ChatGPT, Perplexity and Gemini recommend your business, see competitors and citations, and get ranked fix tasks \u2014 from inside your AI assistant.",
+  "author": {
+    "name": "Alrebro",
+    "email": "contact@alrebro.com",
+    "url": "https://alrebro.com"
+  },
+  "homepage": "https://alrebro.com",
+  "license": "MIT",
+  "keywords": [
+    "ai-visibility",
+    "seo",
+    "geo",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Alrebro AI Visibility",
+    "shortDescription": "See if AI assistants recommend your business",
+    "longDescription": "Track whether ChatGPT, Perplexity and Gemini recommend your business, see competitors and citations, and get ranked fix tasks \u2014 from inside your AI assistant. Run a free scan with no account, or connect your Alrebro account to track visibility weekly, compare competitors, find citation gaps and work through fix tasks. Alrebro never guarantees rankings or AI mentions; it shows real stored answers and honest progress.",
+    "developerName": "Alrebro",
+    "category": "Marketing",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://alrebro.com",
+    "privacyPolicyURL": "https://alrebro.com/privacy",
+    "termsOfServiceURL": "https://alrebro.com/terms",
+    "defaultPrompt": [
+      "Scan my website for AI visibility",
+      "How visible is my business in ChatGPT this week?",
+      "Who is beating me in AI answers and what should I fix first?"
+    ],
+    "brandColor": "#0A1628"
+  }
+}
